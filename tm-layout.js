@@ -5,7 +5,7 @@
 const TM_KEY = 'hr-inside-layout-v4';
 /* Версія розкладки у файлах. Збережене в браузері береться, лише якщо зроблене на цій же версії;
    старі збереження з інших браузерів більше не перекривають файли сайту. Міняти при кожному оновленні TM_DEFAULT. */
-const TM_VERSION = '2026-12-17-l';
+const TM_VERSION = '2026-12-22-d';
 
 const TM_DEFAULT = [  /* розкладка Олександра, 17.12 вечір: Sloop-заголовок, без «інтенсиву» */
   {"id": "title1", "type": "image", "frame": "lettering", "src": "img/titles/sloop_shcho.png", "alt": "Що", "x": 16, "y": 2.4, "w": 34.5, "r": 0, "clip": false, "tape": false, "ar": 1.7740384615384615},
@@ -19,8 +19,8 @@ const TM_DEFAULT = [  /* розкладка Олександра, 17.12 вечі
   {"id": "porosity", "type": "image", "frame": "none", "src": "img/src/porosity-page.webp?v=hq", "ar": 0.9899, "crop": {"t": 12, "r": 0, "b": 0, "l": 0}, "x": 42.1, "y": 84.4, "w": 58, "r": 8.5, "clip": false, "tape": false, "fan": {"to": "guide", "n": 3}},
   {"id": "arrow1", "type": "arrow", "variant": 2, "x": 38.8, "y": 27.4, "w": 10.2, "r": 22.6, "flip": false},
   {"id": "guide", "type": "image", "frame": "none", "src": "img/src/guide-page.webp?v=hq", "ar": 0.707, "crop": {"t": 35, "r": 0, "b": 0, "l": 0}, "x": 17.3, "y": 81.5, "w": 58, "r": -2.8, "clip": false, "tape": false},
-  {"id": "note3", "type": "note", "num": "3", "title": "гайд-діагностика", "sub": "твій тип і стан волосся", "x": 53.5, "y": 63.8, "w": 47, "r": 0, "size": 4.6, "align": "left"},
-  {"id": "arrow3", "type": "arrow", "variant": 2, "x": 44.5, "y": 72.8, "w": 8.1, "r": 101.1, "flip": true}
+  {"id": "note3", "type": "note", "num": "3", "title": "гайд-діагностика", "sub": "твій тип і стан волосся", "x": 44.7, "y": 63.8, "w": 47, "r": 0, "size": 4.6, "align": "left"},
+  {"id": "arrow3", "type": "arrow", "variant": 2, "x": 34.9, "y": 76.4, "w": 8.1, "r": 101.1, "flip": true}
 ];
 
 const TM_HEART = '<svg class="tm-clip" viewBox="0 0 60 70" aria-hidden="true"><path d="M30 66 L30 30 C30 14 8 10 8 26 C8 40 30 46 30 58 C30 46 52 40 52 26 C52 10 30 14 30 30" fill="none" stroke="#a9a9ae" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';

@@ -1323,9 +1323,9 @@ a.btn::after{content:"";position:absolute;inset:4.5px;border:.8px solid rgba(247
 .prog-cta a.btn::after{border-color:rgba(107,26,44,.45)}
 .journal .j-h{font-size:28.5px!important}
 .fit .fit-s{font-size:15.5px!important}
-.how .pt{font-weight:400!important}
-.faq details p{color:var(--wine)!important;font-weight:400!important}
-.prog .les li,.prog .les .les-plus,.prog .les .les-plus b{font-weight:400!important}
+.how .pt{font-weight:450!important}
+.faq details p{color:var(--wine)!important;font-weight:450!important}
+.prog .les li,.prog .les .les-plus,.prog .les .les-plus b{font-weight:500!important}
 a.btn{color:#F7E3E6}
 .hero .msg small,.hero .msg.me small,.hero .msg.hc.me.hc-msg:not(.hc-ira) small,.hero .msg.hc-ira small{font-size:15px;line-height:1.32;margin-bottom:1px}
 .hero .msg small,.hero .msg.me small,.hero .msg.hc.me.hc-msg:not(.hc-ira) small,.hero .msg.hc-ira small{font-size:13px;font-weight:500}
@@ -1428,16 +1428,47 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 /* повідомлення — м'яка тінь: коротка паперова давала темну риску знизу */
 .hero .msg{box-shadow:0 1px 2px rgba(74,15,29,.10),0 6px 16px rgba(74,15,29,.14)}
 /* ярлички: звичайний текст трохи товщий, щоб легше читався */
-.fit .tag p{font-weight:500}
-.fit .tag p b{font-weight:800}
+.fit .tag p{font-weight:450}
+.fit .tag p b{font-weight:700}
 .fit .tag{padding-right:1.6cqw}  /* запас, щоб товщий текст лишався у три рядки */
 /* підписи в дужках під заголовками — трохи товщі */
-.fit .sub.fit-s,.journal .sub.j-s{font-weight:500}
+.fit .sub.fit-s{font-weight:450}
+.journal .sub.j-s{font-weight:450}
 .journal .j-s svg.pb{stroke-width:1.35px}
 /* «Що всередині»: текст трохи товщий, як на ярличках */
-.inside .tm-note .tm-sub{font-weight:500}
-.inside .tm-note b{font-weight:800}
-.inside .tm-note .tm-numimg{margin-bottom:-.09em}  /* цифра ближче до свого тексту */
+.inside .tm-note{font-size:4.33cqw!important}  /* розмір і товщина як на ярличках «Цей інтенсив»: 14 px, 450 / 700 */
+.inside .tm-note .tm-numimg{height:2.23em}
+.inside .tm-note .tm-sub{font-weight:450;font-size:1em;line-height:18px;margin-top:0}
+.inside .tm-note b{font-weight:700;line-height:18px}
+.inside .tm-note .tm-numimg{margin-bottom:-.165em}  /* цифра ближче до свого тексту */
+/* «Як це працює»: ті самі 5 кроків, але картки нижчі й стоять щільніше (983 → ~845 px) */
+.how-in{height:225cqw}
+.how .note-w .note{padding:4.2cqw 4.4cqw 4.6cqw}
+.how .note-w .note.e-oval{padding:5.4cqw 7cqw 6cqw}
+.how .nt-n{margin-bottom:1.3cqw}
+.how .note p{margin-top:1.2cqw}
+.how [data-k="krok1"]{top:40cqw}
+.how [data-k="krok2"]{top:69.5cqw}
+.how [data-k="krok3"]{top:100.5cqw}
+.how [data-k="krok4"]{top:129cqw}
+.how [data-k="krok5"]{top:157.5cqw}
+.how [data-k="finish"]{top:185cqw}
+.how [data-k="strilka1"]{left:60.4cqw;top:65.6cqw}
+.how [data-k="strilka2"]{top:90.5cqw}
+.how [data-k="strilka3"]{top:119cqw}
+.how [data-k="strilka4"]{top:151.5cqw}
+.how [data-k="strilka5"]{top:175cqw}
+.how .how-bow{top:25cqw}
+.how .how-star{top:191.5cqw}
+.how .how-star2{top:204.2cqw}
+/* Одна товщина тексту на весь сайт: звичайний 450, виділений 700; світлий на темно-бордовому 500 */
+.how-s svg.pb{stroke-width:1.35px}
+.how .note-w .note p,.how .nt-n,.girls .g-say,.change .receipt li,.change .receipt li span,.change .r-sub,.hero .hc-t{font-weight:450}
+#why p,.foot3 .f3-card a,.foot3 .f3-req p{font-weight:500}
+.prog .les-t,.change .receipt li b{font-weight:700}
+.prog .les-t small{font-weight:500}
+.hero .hero-h-rest{font-weight:700}
+.hero p.facts-line.facts-under{font-weight:500!important}
 /* Темний режим телефона. Браузер Samsung сам перефарбовує сайти, які не заявили підтримку темного
    («only light» він ігнорує). Тому заявляємо «light dark», а кольори лишаємо свої, світлі. */
 @media (prefers-color-scheme:dark){html{background-color:#ECDFD8;color:var(--ink)}}
