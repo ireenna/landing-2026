@@ -22,8 +22,6 @@ body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:50;
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .center{text-align:center}
 .mono{font-family:"PT Mono",ui-monospace,monospace;letter-spacing:.02em}
-.kicker{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--rose);margin:0 0 10px}
-.kicker.light{color:var(--pink)}
 .h2{font-family:var(--sf);font-weight:800;font-size:30px;line-height:1.12;letter-spacing:-.02em;margin:0 0 14px;color:var(--wine)}
 .h2.light{color:#fff}
 .sub{color:var(--ink2);margin:0 auto 34px;max-width:520px}
@@ -1062,7 +1060,6 @@ section.change{padding-bottom:56px}
 .f3-q2{width:33px;top:184px;right:4px}
 .f3-photo{margin-top:-14px}
 .f3-photo{margin-top:-30px}
-.hero .kicker{font-size:11.5px;letter-spacing:.05em;white-space:nowrap}
 .msg.hc{left:0;right:auto;opacity:0;transform:translateY(12px) scale(.9);transform-origin:0 100%;transition:top .6s cubic-bezier(.3,.7,.3,1),opacity .45s ease,transform .45s cubic-bezier(.3,1.4,.5,1)}
 .msg.hc.me{left:auto;right:0;transform-origin:100% 100%}
 .msg.hc.in{opacity:1;transform:none}
@@ -1091,7 +1088,6 @@ html.intro.intro-go .hero~*{opacity:1}
 .msg.hc.me{transform:translateY(6px)}
 .msg.hc.in{transform:none}
 .hero .facts-line{font-size:11.8px;font-weight:500;line-height:1.4;color:var(--wine);opacity:.85;letter-spacing:0;margin:0 0 24px;white-space:nowrap}
-.hero .kicker{color:var(--wine);text-transform:none;letter-spacing:0;font-size:13px;font-weight:600}
 .hero .msg small,.hero .msg.me small,.hero .msg.hc.me.hc-msg:not(.hc-ira) small{color:var(--wine);text-transform:none;letter-spacing:0;font-size:11px;font-weight:600;opacity:1}
 .hero .msg{color:var(--wine)}
 .hero .facts-line{opacity:1}
@@ -1103,7 +1099,6 @@ html.intro.intro-go .hero~*{opacity:1}
 .hero .msg.hc-ira{max-width:200px}
 .hero .msg small,.hero .msg.me small,.hero .msg.hc.me.hc-msg:not(.hc-ira) small{display:block;color:var(--rose);font-size:12px;font-weight:600;text-transform:none;letter-spacing:0;margin-bottom:1px}
 .hero .msg.hc-ira small{color:var(--wine)}
-.hero .kicker{color:var(--rose)}
 .hero-text h1{line-height:1.07}
 .hero-text h1{color:var(--wine-dk)}
 .hero-text h1{margin-bottom:22px}
@@ -1349,3 +1344,13 @@ a.btn.is-loading::before{content:"";position:absolute;top:50%;left:50%;width:22p
 
 /* iPhone: смуга під годинником бере колір фону body. Беремо колір верху сторінки (крем разом із фактурою паперу), а сам фон лишається кремовим */
 html:not(.is-desk) body{background:linear-gradient(var(--cream),var(--cream)) no-repeat #ECDFD8}
+
+/* перший екран цілком: фото, коментарі, заголовок і кнопка влазять над панеллю браузера (≈690 px у макеті 375) */
+.hero .nav{padding:3px 0 0}
+.hero-stage{height:435px}
+.outline-title{top:4px;font-size:72px}
+.hero-photo{top:54px;width:240px;height:324px}
+.hero .msg{max-width:158px;font-size:14px;line-height:1.28;padding:7px 11px 7px}
+.hero .msg.hc-ira{max-width:186px}
+.hero .hero-text h1{margin-bottom:13px}
+.m1{top:189px}.m2{top:248px}.m3{top:288px}
