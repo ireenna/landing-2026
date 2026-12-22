@@ -4,19 +4,19 @@
    h — висота блоку. tags: x/y — лівий верхній кут ярличка, w — ширина, r — поворот у градусах.
    Сайт бере розкладку з редактора (localStorage), якщо вона збережена на цій же версії, інакше FIT_DEFAULT. */
 const FIT_KEY = 'hr-fit-layout-v1';
-const FIT_VERSION = '2026-12-18-b';
+const FIT_VERSION = '2026-12-18-b-b';
 const FIT_PHOTO_AR = 1500 / 1800;
 
 const FIT_DEFAULT = {  /* розкладка Олександра з редактора, 18.12 */
   h: 284,
   photo: { x: -100, y: 1.3, w: 340.8 },
   tags: [
-    { x: -1.2, y: 50.5,  w: 48,   r: -3 },
-    { x: 56.2, y: 45.1,  w: 44,   r: 2.5 },
-    { x: 22.2, y: 93.5,  w: 47.5, r: 2 },
-    { x: -4,   y: 135.8, w: 45.5, r: -2.5 },
-    { x: 25.8, y: 171.6, w: 46.5, r: -2 },
-    { x: -3.9, y: 219.2, w: 49.5, r: -10 }
+    { x: -3.2, y: 50.5, w: 51.5, r: -3 },
+    { x: 53.6, y: 45.1, w: 47.5, r: 2.5 },
+    { x: 20.6, y: 93.5, w: 51, r: 2 },
+    { x: -4.6, y: 135.8, w: 49, r: -2.5 },
+    { x: 25, y: 171.6, w: 50, r: -2 },
+    { x: -4.4, y: 219.2, w: 53, r: -10 }
   ]
 };
 
@@ -34,12 +34,15 @@ function fitSave(layout){
 
 function fitApply(doc, L){
   const inn = doc.querySelector('.fit-in'); if (!inn) return;
-  inn.style.height = L.h + 'cqw';
+  /* старі браузери без cqw (iOS 15): рахуємо в пікселях від ширини полотна */
+  const px = window.CSS && CSS.supports('width','1cqw') ? 0 : doc.querySelector('.fit-art').clientWidth / 100;
+  const cq = n => px ? (n * px).toFixed(2) + 'px' : n + 'cqw';
+  inn.style.height = cq(L.h);
   const ph = inn.querySelector('.fit-photo');
-  ph.style.left = L.photo.x + 'cqw';
-  ph.style.top = L.photo.y + 'cqw';
-  ph.style.width = L.photo.w + 'cqw';
-  ph.style.height = (L.photo.w * FIT_PHOTO_AR) + 'cqw';
+  ph.style.left = cq(L.photo.x);
+  ph.style.top = cq(L.photo.y);
+  ph.style.width = cq(L.photo.w);
+  ph.style.height = cq(L.photo.w * FIT_PHOTO_AR);
   inn.querySelectorAll('.tag').forEach((t, i) => {
     const g = L.tags[i]; if (!g) return;
     t.style.setProperty('--x', g.x);

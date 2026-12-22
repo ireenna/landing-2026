@@ -26,7 +26,7 @@ body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:50;
 .h2.light{color:#fff}
 .sub{color:var(--ink2);margin:0 auto 34px;max-width:520px}
 .btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:17px 28px;border-radius:999px;box-shadow:0 10px 24px rgba(107,26,44,.25);transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
+@media (hover:hover){.btn:hover{transform:translateY(-2px)}}
 section{position:relative}
 .hero{background:radial-gradient(120% 70% at 50% 30%,#F6DDE0 0%,var(--cream) 70%);padding-bottom:56px}
 .nav{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:10px}
@@ -136,7 +136,7 @@ section{position:relative}
 @media (min-width:99999px){
 .inside{padding:0 20px 90px}
 }
-.inside{padding:0!important}
+.inside{padding:0}
 .inside{overflow:hidden}
 .inside .tm{width:min(126%,1100px);max-width:none;margin:0;left:50%;transform:translateX(-50%)}
 .tm-numc{width:2.1em;height:1.9em;color:#7a1020}
@@ -275,7 +275,7 @@ html.is-desk{overflow-x:hidden}
 .journal{background:#F8E5E7 url(img/pink-surface.webp) center top/100% auto repeat-y}
 .journal{background:linear-gradient(rgba(247,240,232,0) calc(100% - 160px),var(--cream) 100%),#F8E5E7 url(img/pink-surface.webp) center top/100% auto repeat-y}
 .journal{background:linear-gradient(#FFEAEE 0,var(--cream) 260px,var(--cream) 100%);position:relative;z-index:1}
-.inside{overflow-x:clip;overflow-y:visible;z-index:52}
+.inside{z-index:52}
 .journal{background:linear-gradient(rgba(247,240,232,0) 0,rgba(247,240,232,0) 40px,var(--cream) 420px,var(--cream) 100%),#F8E5E7 url(img/pink-surface.webp) center top/100% auto repeat-y}
 .journal{background:linear-gradient(rgba(247,240,232,0) 0,rgba(247,240,232,0) 30px,var(--cream) 300px,var(--cream) 100%),url(img/inside-tail.jpg?v=2) center top/100% auto no-repeat,var(--cream)}
 .journal{background:none;z-index:51}
@@ -285,7 +285,7 @@ html.is-desk{overflow-x:hidden}
 .journal::before{height:100px;-webkit-mask:linear-gradient(#000 0,transparent 80px);mask:linear-gradient(#000 0,transparent 80px)}
 .iba{position:relative;margin:40px auto 10px;width:88%;max-width:520px}
 .iba-clip{position:absolute;z-index:5;top:-30px;left:50%;width:27%;transform:translateX(-50%);filter:drop-shadow(0 6px 6px rgba(74,15,29,.25));pointer-events:none}
-.iba-frame{--p:50%;position:relative;aspect-ratio:3/4;overflow:hidden;box-shadow:0 18px 34px -14px rgba(74,15,29,.35);touch-action:pan-y}
+.iba-frame{--p:50%;position:relative;aspect-ratio:3/4;overflow:hidden;box-shadow:0 18px 34px -14px rgba(74,15,29,.35);touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .iba-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
 .iba-before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
 .iba-line{position:absolute;top:0;bottom:0;left:var(--p);width:1px;background:rgba(251,246,239,.9);transform:translateX(-.5px);pointer-events:none}
@@ -293,7 +293,7 @@ html.is-desk{overflow-x:hidden}
 .iba-knob::before,.iba-knob::after{content:"";position:absolute;top:50%;width:7px;height:7px;margin-top:-4px;border:solid #FBF6EF;border-width:0 0 1px 1px}
 .iba-knob::before{left:11px;transform:rotate(45deg)}
 .iba-knob::after{right:11px;transform:rotate(-135deg)}
-.iba-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.iba-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none;-webkit-appearance:none;appearance:none}
 .iba{container-type:inline-size;margin-top:56px}
 .iba-clip{left:auto;right:6cqw;top:-15.6cqw;width:24cqw;transform:none;filter:drop-shadow(0 3px 3px rgba(74,15,29,.3))}
 .iba-clip{top:-13.8cqw}
@@ -388,7 +388,7 @@ html.is-desk{overflow-x:hidden}
 .how [data-k="strilka5"]{left:39cqw;top:216cqw}
 .how-in{height:252cqw}
 .how .note{--r:1.6cqw;--bg:rgba(251,246,239,.8);position:absolute;width:60cqw;padding:6cqw 6cqw 6.4cqw;text-align:center;color:#6B1A2C;
-  background:var(--bg);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  background:var(--bg);
   -webkit-mask:linear-gradient(#000 0 0) center/calc(100% - 2*var(--r)) calc(100% - 2*var(--r)) no-repeat,radial-gradient(circle closest-side,#000 96%,transparent) 0 0/calc(2*var(--r)) calc(2*var(--r)) round;
   mask:linear-gradient(#000 0 0) center/calc(100% - 2*var(--r)) calc(100% - 2*var(--r)) no-repeat,radial-gradient(circle closest-side,#000 96%,transparent) 0 0/calc(2*var(--r)) calc(2*var(--r)) round;
   transform:rotate(var(--tilt,0deg))}
@@ -1354,3 +1354,31 @@ html:not(.is-desk) body{background:linear-gradient(var(--cream),var(--cream)) no
 .hero .msg.hc-ira{max-width:186px}
 .hero .hero-text h1{margin-bottom:13px}
 .m1{top:189px}.m2{top:248px}.m3{top:288px}
+
+/* «Що всередині»: рваний край і ручка — у межах блоку. Safari на iPhone при overflow-x:clip обрізав і те, що виступало вниз */
+.inside{overflow:hidden;padding-bottom:110px;margin-bottom:-30px;pointer-events:none}
+.inside>*{pointer-events:auto}
+.inside::after{top:calc(100% - 110px)}
+.inside .pen-anchor{bottom:110px;pointer-events:none}
+
+/* Захист: текст і фото не виділяються, на iPhone довге натискання не пропонує «Зберегти» */
+html{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img,video{-webkit-user-drag:none}
+
+/* Різні браузери: без автоматичного збільшення тексту, без примусової темної теми, без кнопки «play» поверх кружечка */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light}
+.g-circle::-webkit-media-controls,.g-circle::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+
+/* Фігурні краї паперу — одна готова форма замість кількох шарів: Safari складав шари з рисками на стиках і ламаними зубчиками */
+.how .note-w .note.e-wave{-webkit-mask:url(img/edges/khvylya.webp) 0 0/100% 100% no-repeat;mask:url(img/edges/khvylya.webp) 0 0/100% 100% no-repeat}
+.how .note-w .note.e-vic{-webkit-mask:url(img/edges/mushlya.webp) 0 0/100% 100% no-repeat;mask:url(img/edges/mushlya.webp) 0 0/100% 100% no-repeat}
+.why .why-paper.e-fest{-webkit-mask:url(img/edges/feston.webp) 0 0/100% 100% no-repeat;mask:url(img/edges/feston.webp) 0 0/100% 100% no-repeat}
+
+/* Більший текст, щоб легше читалося з телефона (22.12): ярлички 12,8 → 14, «Чому саме» 15 → 16 */
+.fit .tag{font-size:4.33cqw}
+.why .why-lead,.why .ov p{font-size:16px}
+.why .why-lead{letter-spacing:-.015em}
+.why .ov4 p{padding-left:42%;letter-spacing:-.01em}
+.why .why-note .why-mark{font-size:16px!important;letter-spacing:-.012em}
+.prog-list{margin-top:32px}
