@@ -1367,7 +1367,7 @@ body *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 img,video{-webkit-user-drag:none}
 
 /* Різні браузери: без автоматичного збільшення тексту, без примусової темної теми, без кнопки «play» поверх кружечка */
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark}
 .g-circle::-webkit-media-controls,.g-circle::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
 
 /* Фігурні краї паперу — одна готова форма замість кількох шарів: Safari складав шари з рисками на стиках і ламаними зубчиками */
@@ -1434,3 +1434,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light
 /* підписи в дужках під заголовками — трохи товщі */
 .fit .sub.fit-s,.journal .sub.j-s{font-weight:500}
 .journal .j-s svg.pb{stroke-width:1.35px}
+/* «Що всередині»: текст трохи товщий, як на ярличках */
+.inside .tm-note .tm-sub{font-weight:500}
+.inside .tm-note b{font-weight:800}
+.inside .tm-note .tm-numimg{margin-bottom:-.09em}  /* цифра ближче до свого тексту */
+/* Темний режим телефона. Браузер Samsung сам перефарбовує сайти, які не заявили підтримку темного
+   («only light» він ігнорує). Тому заявляємо «light dark», а кольори лишаємо свої, світлі. */
+@media (prefers-color-scheme:dark){html{background-color:#ECDFD8;color:var(--ink)}}
