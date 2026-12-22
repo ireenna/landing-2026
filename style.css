@@ -1441,3 +1441,5 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 /* Темний режим телефона. Браузер Samsung сам перефарбовує сайти, які не заявили підтримку темного
    («only light» він ігнорує). Тому заявляємо «light dark», а кольори лишаємо свої, світлі. */
 @media (prefers-color-scheme:dark){html{background-color:#ECDFD8;color:var(--ink)}}
+/* Браузер Samsung: без фактур із multiply (у його темному режимі вони стають сірою пеленою поверх усього) */
+.samsung body::before,.samsung .tm-frame::before,.samsung .tm-iscr::before,.samsung .tm-iphone::after,.samsung .how .mini::before,.samsung .how .mini::after,.samsung .how .inci p::after{content:none;display:none}

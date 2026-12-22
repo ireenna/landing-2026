@@ -35,6 +35,8 @@
 })();
 /* спершу перший екран, а щойно він готовий — одразу весь сайт */
 document.documentElement.classList.add('lz');
+/* браузер Samsung у темному режимі ламає накладання фактури паперу: сіра пелена на весь сайт */
+if (/SamsungBrowser/i.test(navigator.userAgent)) document.documentElement.classList.add('samsung');
 </script>
 <link rel="preconnect" href="https://mono-telegram-access.irina-kbts.workers.dev" crossorigin>
 <link rel="preconnect" href="https://pay.monobank.ua">
@@ -57,7 +59,7 @@ document.documentElement.classList.add('lz');
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=663">
+<link rel="stylesheet" href="style.css?v=664">
 </head>
 <body>
 <header class="hero">
