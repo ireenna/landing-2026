@@ -1394,3 +1394,16 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light
 .prog-cta a.btn.is-loading::before{border-color:rgba(107,26,44,.25);border-top-color:var(--wine)}
 /* «за моїми плечима…» стоїть рівно з лівим краєм фото над ним (так вирішив Олександр) */
 .why .why-lead{padding-left:39px}
+
+/* «Цей інтенсив для тебе» — майже в один екран: ярлички так само висять на шторці, номерок угорі поруч з отвором */
+.fit-in{height:211cqw}
+.fit .tag{padding:11cqw 3cqw 3.1cqw 3.6cqw;line-height:1.26}
+.fit .tag-num{position:absolute;left:4.6cqw;top:3.3cqw;height:8.6cqw;margin:0}
+.fit .tag p{margin:0}
+/* цифри намальовані різної висоти — зрівняні, щоб відступи «кут — цифра — текст» були однакові на всіх ярличках */
+.fit .tag-num[aria-label="3"]{height:9.4cqw;top:2.8cqw}
+.fit .tag-num[aria-label="5"]{height:7.8cqw;top:4.1cqw}
+.fit .tag-num[aria-label="6"]{height:7cqw;top:3.9cqw}
+/* перший блок нижчий: заголовок у три рядки замість чотирьох, менше порожнього під ним */
+.hero .hero-text h1{font-size:24px;line-height:1}
+.hero{padding-bottom:38px}
