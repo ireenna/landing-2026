@@ -1312,9 +1312,9 @@ section.girls{padding-bottom:48px}
 .inside::after{height:81px}
 .journal .j-head{padding-top:10px}
 .how::after{display:block;height:300px;background:linear-gradient(rgba(252,242,236,.72),rgba(252,240,235,.6) 45%,rgba(252,240,235,0))}
-.inside::after{height:96px;background:url(img/inside-torn.webp?v=1) center top/100% 100% no-repeat;filter:drop-shadow(0 .8px .6px rgba(60,15,25,.28)) drop-shadow(0 4px 6px rgba(74,15,29,.2))}
+.inside::after{height:103px;background:url(img/inside-nyz-rivnyi.webp?v=1) center top/100% 100% no-repeat;filter:drop-shadow(0 .8px .6px rgba(60,15,25,.28)) drop-shadow(0 4px 6px rgba(74,15,29,.2))}
 .journal::after{display:none}
-.inside .tm{background-image:url(img/inside-paper-torn.webp?v=1)}
+.inside .tm{background-image:url(img/inside-paper-rivnyi.webp?v=1)}
 .prog-cta{margin-top:32px;text-align:center}
 .prog-cta .btn{background:#F7E3E6;color:var(--wine)}
 a.btn{box-sizing:border-box;width:312px;max-width:100%;padding-left:12px;padding-right:12px;text-align:center}
@@ -1355,7 +1355,7 @@ html:not(.is-desk) body{background:linear-gradient(var(--cream),var(--cream)) no
 .hero .hero-text h1{margin-bottom:13px}
 .m1{top:189px}.m2{top:248px}.m3{top:288px}
 
-/* «Що всередині»: рваний край і ручка — у межах блоку. Safari на iPhone при overflow-x:clip обрізав і те, що виступало вниз */
+/* «Що всередині»: край аркуша і ручка — у межах блоку. Safari на iPhone при overflow-x:clip обрізав і те, що виступало вниз */
 .inside{overflow:hidden;padding-bottom:110px;margin-bottom:-30px;pointer-events:none}
 .inside>*{pointer-events:auto}
 .inside::after{top:calc(100% - 110px)}
@@ -1431,3 +1431,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light
 .fit .tag p{font-weight:500}
 .fit .tag p b{font-weight:800}
 .fit .tag{padding-right:1.6cqw}  /* запас, щоб товщий текст лишався у три рядки */
+/* підписи в дужках під заголовками — трохи товщі */
+.fit .sub.fit-s,.journal .sub.j-s{font-weight:500}
+.journal .j-s svg.pb{stroke-width:1.35px}
