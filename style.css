@@ -1346,3 +1346,6 @@ a.btn.is-loading::before{content:"";position:absolute;top:50%;left:50%;width:22p
 @keyframes btn-spin{to{transform:rotate(360deg)}}
 .toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));z-index:120;box-sizing:border-box;width:312px;max-width:92%;padding:14px 20px;border-radius:16px;background:var(--wine-dk);color:#F7E3E6;font:500 15px/1.35 var(--sf);letter-spacing:-.02em;text-align:center;opacity:0;visibility:hidden;transform:translate(-50%,12px);transition:opacity .3s,transform .3s,visibility 0s .3s}
 .toast.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+
+/* iPhone: смуга під годинником бере колір фону body. Беремо колір верху сторінки (крем разом із фактурою паперу), а сам фон лишається кремовим */
+html:not(.is-desk) body{background:linear-gradient(var(--cream),var(--cream)) no-repeat #ECDFD8}
