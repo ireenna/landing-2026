@@ -1382,3 +1382,15 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light
 .why .ov4 p{padding-left:42%;letter-spacing:-.01em}
 .why .why-note .why-mark{font-size:16px!important;letter-spacing:-.012em}
 .prog-list{margin-top:32px}
+
+/* Чек: зубчики однією фігурою — з багатьох смужок маски на iPhone були видні вертикальні риски */
+.receipt{-webkit-mask:none;mask:none;clip-path:polygon(0 8.5px,calc(50% - 170px) 10px,calc(50% - 160px) 0,calc(50% - 150px) 10px,calc(50% - 140px) 0,calc(50% - 130px) 10px,calc(50% - 120px) 0,calc(50% - 110px) 10px,calc(50% - 100px) 0,calc(50% - 90px) 10px,calc(50% - 80px) 0,calc(50% - 70px) 10px,calc(50% - 60px) 0,calc(50% - 50px) 10px,calc(50% - 40px) 0,calc(50% - 30px) 10px,calc(50% - 20px) 0,calc(50% - 10px) 10px,calc(50% + 0px) 0,calc(50% + 10px) 10px,calc(50% + 20px) 0,calc(50% + 30px) 10px,calc(50% + 40px) 0,calc(50% + 50px) 10px,calc(50% + 60px) 0,calc(50% + 70px) 10px,calc(50% + 80px) 0,calc(50% + 90px) 10px,calc(50% + 100px) 0,calc(50% + 110px) 10px,calc(50% + 120px) 0,calc(50% + 130px) 10px,calc(50% + 140px) 0,calc(50% + 150px) 10px,calc(50% + 160px) 0,calc(50% + 170px) 10px,100% 8.5px,100% calc(100% - 8.5px),calc(50% + 170px) calc(100% - 10px),calc(50% + 160px) 100%,calc(50% + 150px) calc(100% - 10px),calc(50% + 140px) 100%,calc(50% + 130px) calc(100% - 10px),calc(50% + 120px) 100%,calc(50% + 110px) calc(100% - 10px),calc(50% + 100px) 100%,calc(50% + 90px) calc(100% - 10px),calc(50% + 80px) 100%,calc(50% + 70px) calc(100% - 10px),calc(50% + 60px) 100%,calc(50% + 50px) calc(100% - 10px),calc(50% + 40px) 100%,calc(50% + 30px) calc(100% - 10px),calc(50% + 20px) 100%,calc(50% + 10px) calc(100% - 10px),calc(50% + 0px) 100%,calc(50% - 10px) calc(100% - 10px),calc(50% - 20px) 100%,calc(50% - 30px) calc(100% - 10px),calc(50% - 40px) 100%,calc(50% - 50px) calc(100% - 10px),calc(50% - 60px) 100%,calc(50% - 70px) calc(100% - 10px),calc(50% - 80px) 100%,calc(50% - 90px) calc(100% - 10px),calc(50% - 100px) 100%,calc(50% - 110px) calc(100% - 10px),calc(50% - 120px) 100%,calc(50% - 130px) calc(100% - 10px),calc(50% - 140px) 100%,calc(50% - 150px) calc(100% - 10px),calc(50% - 160px) 100%,calc(50% - 170px) calc(100% - 10px),0 calc(100% - 8.5px))}
+/* Стик «Що зміниться» → запрошення: темне фото не доходить до країв блоку, тож на iPhone не проступає рискою */
+.invite{margin-top:-1px;padding-top:45px;background:linear-gradient(#F2D4D5 50%,#FDE3E7 50%)}
+.invite::before{-webkit-clip-path:inset(24px 0 16px);clip-path:inset(24px 0 16px)}
+.invite::after{top:-2px;bottom:-1px}
+/* коло завантаження на світлій кнопці «Програми» */
+.prog-cta a.btn.is-loading{color:transparent}
+.prog-cta a.btn.is-loading::before{border-color:rgba(107,26,44,.25);border-top-color:var(--wine)}
+/* «за моїми плечима…» стоїть рівно з лівим краєм фото над ним */
+.why .why-lead{padding-left:39px}
