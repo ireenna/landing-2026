@@ -1427,3 +1427,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light
 .hero .facts-line.facts-under{color:var(--wine-dk)}
 /* повідомлення — м'яка тінь: коротка паперова давала темну риску знизу */
 .hero .msg{box-shadow:0 1px 2px rgba(74,15,29,.10),0 6px 16px rgba(74,15,29,.14)}
+/* ярлички: звичайний текст трохи товщий, щоб легше читався */
+.fit .tag p{font-weight:500}
+.fit .tag p b{font-weight:800}
+.fit .tag{padding-right:1.6cqw}  /* запас, щоб товщий текст лишався у три рядки */
