@@ -65,9 +65,8 @@
 
   async function run(){
     await wait(500);
-    for(var i = 0; i < 3; i++){ addComment(); await wait(320); }
+    for(var i = 0; i < 3; i++){ addComment(); await wait(i < 2 ? 320 : 160); }
     reveal();      // коментарі на місці — плавно з'являється заголовок і все нижче
-    await wait(1300);
     await whenVisible();
     // знизу друкує Іра
     side = 1;
@@ -78,13 +77,13 @@
     stage.appendChild(typing);
     typing.style.top = (SLOTS[3] + iraH - typing.offsetHeight) + 'px';
     show(typing);
-    await wait(850);
+    await wait(480);
     typing.classList.remove('in');
     setTimeout(function(){ typing.remove(); }, 300);
-    await wait(150);
+    await wait(100);
     var ira = make(IRA_HTML, 'hc-msg hc-ira');
     place(ira, 3);
-    show(ira);     // Іра відповідає вже після заголовка; на цьому анімація зупиняється
+    show(ira);     // Іра відповідає через ~1,9 с після відкриття; на цьому анімація зупиняється
   }
   run();
 })();

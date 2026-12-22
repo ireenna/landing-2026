@@ -1405,5 +1405,25 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light
 .fit .tag-num[aria-label="5"]{height:7.8cqw;top:4.1cqw}
 .fit .tag-num[aria-label="6"]{height:7cqw;top:3.9cqw}
 /* перший блок нижчий: заголовок у три рядки замість чотирьох, менше порожнього під ним */
-.hero .hero-text h1{font-size:24px;line-height:1}
-.hero{padding-bottom:38px}
+.hero .hero-text h1{font-size:20px;line-height:1.05;margin-bottom:13px}
+.hero-h-rest{max-width:290px;margin:0 auto}  /* три рядки на будь-якому телефоні */
+.hero .hero-sloop{margin:10px auto -4px}
+.hero{padding-bottom:28px}
+/* «Результати вдома» нижчі: на фото зрізана лише порожня стіна зверху й смужка футболки знизу, менші відступи */
+.journal .j-head{padding-top:4px}
+.iba{width:84%;margin-top:38px;margin-bottom:0}
+.iba-frame{aspect-ratio:330/402}
+.iba-frame img{object-position:50% 63%}
+.iba-clip{top:-11.4cqw}
+.iba-caps{height:12.2cqw}
+.iba-cta{margin:20px 0 10px}
+/* «Результат» без «и» — той самий розмір літер */
+.j-sloop{width:71.0%}
+/* текст коментарів на першому блоці — колір заголовка */
+.hero .msg{color:var(--wine-dk)}
+/* підпис «з коментарів» — глибокий рожевий, винний не сподобався */
+.hero .msg:not(.hc-ira) small,.hero .msg.me:not(.hc-ira) small,.hero .msg.hc.me.hc-msg:not(.hc-ira) small{color:#A8455C}
+/* рядок під кнопкою — темно-винний, як заголовок */
+.hero .facts-line.facts-under{color:var(--wine-dk)}
+/* повідомлення — м'яка тінь: коротка паперова давала темну риску знизу */
+.hero .msg{box-shadow:0 1px 2px rgba(74,15,29,.10),0 6px 16px rgba(74,15,29,.14)}
