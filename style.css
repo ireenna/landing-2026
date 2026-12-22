@@ -1392,5 +1392,5 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light
 /* коло завантаження на світлій кнопці «Програми» */
 .prog-cta a.btn.is-loading{color:transparent}
 .prog-cta a.btn.is-loading::before{border-color:rgba(107,26,44,.25);border-top-color:var(--wine)}
-/* «за моїми плечима…» стоїть рівно з лівим краєм фото над ним */
-.why .why-lead{padding-left:39px}
+/* «за моїми плечима…» трохи праворуч */
+.why .why-lead{padding-left:16px}
