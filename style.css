@@ -607,7 +607,7 @@ html.is-desk{overflow-x:hidden}
 .why .ins.ph{display:flex;align-items:center;justify-content:center;background:rgba(251,246,239,.16);border:1px dashed rgba(251,246,239,.4);color:rgba(251,246,239,.7);font-size:11px;text-align:center}
 .why .ov1{min-height:200px}
 .why .ov1 p{padding-top:40px}
-.why .ov1 .ins-a{right:0;top:0;width:58%;aspect-ratio:16/10;opacity:.85}
+.why .ov1 .ins-a{right:0;top:0;width:58%;aspect-ratio:16/10}
 .why .ov1 .ins-b{right:12%;top:78px;width:62%;aspect-ratio:16/8;object-position:0 0}
 .why .ov2 p{text-align:right;padding-top:46px}
 .why .ov2 .ins{left:0;top:0;width:46%;aspect-ratio:1/1}
@@ -631,9 +631,7 @@ html.is-desk{overflow-x:hidden}
 .why .ov p{text-shadow:none;font-weight:600}
 .why .ov-star{color:var(--pink);font-size:.9em;margin-right:2px}
 .why .why-lead{color:#fff}
-.why .ov1 .ins-a,.why .ov1 .ins-b{opacity:.85}
-.why .ov1 .ins-grp{position:absolute;inset:0;z-index:1;opacity:.85}
-.why .ov1 .ins-a,.why .ov1 .ins-b{opacity:1}
+.why .ov1 .ins-grp{position:absolute;inset:0;z-index:1}
 .why .ov3{min-height:190px}
 .why .ov3 .fan{position:absolute;width:86%;box-shadow:0 10px 22px rgba(0,0,0,.45);display:block}
 .why .ov3 .f2{right:6%;top:6px;transform:rotate(-2deg)}
@@ -642,7 +640,7 @@ html.is-desk{overflow-x:hidden}
 .why .ov4 p{padding-left:16%}
 .why .ov4 p{padding-left:34%}
 .why .ov4{min-height:180px}
-.why .ov4 .ins-pair{position:absolute;left:0;top:0;width:50%;height:175px;z-index:1;opacity:.85}
+.why .ov4 .ins-pair{position:absolute;left:0;top:0;width:50%;height:175px;z-index:1}
 .why .ov4 .pr{position:absolute;display:block;box-shadow:0 10px 22px rgba(0,0,0,.45)}
 .why .ov4 .p1{left:0;top:6px;width:88%;transform:rotate(-5deg)}
 .why .ov4 .p2{left:14%;top:48px;width:86%;transform:rotate(3deg)}
@@ -650,7 +648,7 @@ html.is-desk{overflow-x:hidden}
 .why .ov4 .pr1{left:0;top:6px;width:88%;transform:rotate(-5deg)}
 .why .ov4 .pr2{left:14%;top:48px;width:86%;transform:rotate(3deg)}
 .why .ov2{min-height:220px}
-.why .ov2 .ins-shelf{left:2%;top:0;width:34%;aspect-ratio:auto;height:auto;opacity:.85;transform:rotate(-3deg)}
+.why .ov2 .ins-shelf{left:2%;top:0;width:34%;aspect-ratio:auto;height:auto;transform:rotate(-3deg)}
 .why .ov2 p{padding-top:80px}
 .why .ov2{min-height:170px}
 .why .ov2 .ins-shelf{width:40%}
@@ -676,7 +674,7 @@ html.is-desk{overflow-x:hidden}
 .why .ov4{min-height:150px}
 .why .ov4 p{padding-left:46%;padding-top:48px}
 .why .ov3{min-height:165px}
-.why .ov3 .ins-wins{position:absolute;right:0;top:0;width:46%;height:160px;z-index:1;opacity:.9}
+.why .ov3 .ins-wins{position:absolute;right:0;top:0;width:46%;height:160px;z-index:1}
 .why .ov3 .win{position:absolute;width:78%;background:#fff;box-shadow:0 8px 18px rgba(0,0,0,.45);border:1px solid #c9c9c9}
 .why .ov3 .win img{display:block;width:100%}
 .why .ov3 .w1{left:0;top:0}
@@ -714,11 +712,10 @@ html.is-desk{overflow-x:hidden}
 .why .why-beads{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .why .why-beads svg{position:absolute;left:0;top:0;overflow:visible}
 .why .why-photo .kutyk.lace{width:34%;filter:drop-shadow(0 1px 2px rgba(40,5,15,.35))}
-.why .ins-a,.why .ins-b,.why .win img,.why .pr{filter:sepia(.22) saturate(.95) brightness(.95) contrast(.96)}
 .why mark{border-image-source:url(img/decor/vydilyashka-krem-bez.png)}
 .why .ins,.why .ov4 .pr,.why .ov3 .win{box-shadow:none}
 .why .ins{filter:drop-shadow(.12cqw .28cqw .18cqw rgba(60,15,25,.5)) drop-shadow(.25cqw .9cqw 1cqw rgba(110,40,55,.22))}
-.why .ins-a,.why .ins-b,.why .ov4 .pr{filter:sepia(.22) saturate(.95) brightness(.95) contrast(.96) drop-shadow(.12cqw .28cqw .18cqw rgba(60,15,25,.5)) drop-shadow(.25cqw .9cqw 1cqw rgba(110,40,55,.22))}
+.why .ins-a,.why .ins-b,.why .ov4 .pr{filter:drop-shadow(.12cqw .28cqw .18cqw rgba(60,15,25,.5)) drop-shadow(.25cqw .9cqw 1cqw rgba(110,40,55,.22))}
 .why .ov3 .win{filter:drop-shadow(.12cqw .28cqw .18cqw rgba(60,15,25,.5)) drop-shadow(.25cqw .9cqw 1cqw rgba(110,40,55,.22))}
 .science.why{background:#5A1424 url(img/tex-wine-tile.jpg?v=2) 0 0/600px auto repeat;background-blend-mode:normal}
 .why .why-photo .kutyk{display:none}
@@ -1150,9 +1147,6 @@ section.girls{background:var(--cream)}
 .g-ab{position:absolute;left:0;top:0;width:226px;margin:0;display:flex;justify-content:space-around;align-items:center;height:34px}
 .g-ab img{height:26px;width:auto}
 .g-ph{position:absolute;width:226px;height:226px;object-fit:cover;box-shadow:.4px .9px .6px rgba(60,15,25,.5),.8px 2.9px 3.2px rgba(110,40,55,.22)}
-.g1{left:0;top:38px;transform:rotate(-1.5deg)}
-.g2{right:0;top:230px;transform:rotate(1.8deg)}
-.g3{left:0;top:420px;transform:rotate(-1.2deg)}
 .g-say{margin:0;width:284px;box-sizing:border-box;padding:10px 14px 11px;text-align:left;background:#fff;color:#2E0810;font:500 15px/1.32 var(--sf);border-radius:18px 18px 18px 4px;box-shadow:.4px .9px .6px rgba(60,15,25,.5),.8px 2.9px 3.2px rgba(110,40,55,.22)}
 .g-say.r{align-self:flex-end;border-radius:18px 18px 4px 18px}
 .g-say small{display:block;margin-bottom:2px;font-size:12px;font-weight:600;color:var(--rose)}
@@ -1181,22 +1175,10 @@ section.girls{background:var(--cream)}
 .g-pair .g-say+.g-say{border-top-left-radius:6px}
 .g-say time{float:right;margin:5px -3px -3px 12px;font-size:12px;line-height:1.32;color:#9A7F84}
 .g-say::after{content:"";display:block;clear:both}
-.g-girl{width:343px;max-width:100%;margin:40px auto 0;box-sizing:border-box;padding:0 8px;display:flex;flex-direction:column;align-items:flex-start}
-.g-girl .g-ab{position:static;width:272px;margin-bottom:4px}
-.g-girl .g-ph{position:static;width:272px;height:272px;margin-bottom:14px}
-.g-girl .g2{align-self:flex-end}
-.girls-h+.g-girl{margin-top:24px}
-.g-girl{padding:0;margin-top:52px}
-.girls-h+.g-girl{margin-top:22px}
-.g-girl .g-ab{width:100%;margin-bottom:6px}
 .g-duo{position:relative;width:100%;margin-bottom:12px;box-shadow:.4px .9px .6px rgba(60,15,25,.5),.8px 2.9px 3.2px rgba(110,40,55,.22)}
-.g-girl .g-ph{display:block;width:100%;height:auto;aspect-ratio:1;margin:0;transform:none;box-shadow:none}
-.g-girl>.g-say,.g-girl>.g-pair{margin-left:8px}
 section.girls{padding-bottom:56px}
 section.change{position:relative}
 .change::before{content:"";position:absolute;left:0;right:0;top:0;height:80px;pointer-events:none;background:linear-gradient(var(--cream),rgba(247,240,232,0))}
-.g-girl{margin-top:28px}
-.girls-h+.g-girl{margin-top:22px}
 .g-circle{display:block;width:220px;height:220px;margin:0 0 8px 8px;border-radius:50%;object-fit:cover;background:#E9DED6;box-shadow:.4px .9px .6px rgba(60,15,25,.5),.8px 2.9px 3.2px rgba(110,40,55,.22)}
 .girls-cta{margin-top:36px;text-align:center}
 section.girls{padding-bottom:36px}
@@ -1335,7 +1317,6 @@ a.btn{color:#F7E3E6}
 .g-duo .g-after{position:absolute;z-index:51;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 0 0 50%);pointer-events:none}
 .g-circle{position:relative;z-index:51}
 .tm-iscr::before{display:none}
-.g-girl .g-ab{align-items:flex-end;box-sizing:border-box;padding-bottom:4px}
 a.btn.is-loading{color:transparent;pointer-events:none}
 a.btn.is-loading::before{content:"";position:absolute;top:50%;left:50%;width:22px;height:22px;margin:-11px 0 0 -11px;box-sizing:border-box;border:2px solid rgba(247,227,230,.35);border-top-color:#F7E3E6;border-radius:50%;animation:btn-spin .7s linear infinite}
 @keyframes btn-spin{to{transform:rotate(360deg)}}
@@ -1373,7 +1354,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 /* Фігурні краї паперу — одна готова форма замість кількох шарів: Safari складав шари з рисками на стиках і ламаними зубчиками */
 .how .note-w .note.e-wave{-webkit-mask:url(img/edges/khvylya.webp) 0 0/100% 100% no-repeat;mask:url(img/edges/khvylya.webp) 0 0/100% 100% no-repeat}
 .how .note-w .note.e-vic{-webkit-mask:url(img/edges/mushlya.webp) 0 0/100% 100% no-repeat;mask:url(img/edges/mushlya.webp) 0 0/100% 100% no-repeat}
-.why .why-paper.e-fest{-webkit-mask:url(img/edges/feston.webp) 0 0/100% 100% no-repeat;mask:url(img/edges/feston.webp) 0 0/100% 100% no-repeat}
+.why .why-paper.e-fest{-webkit-mask:url(img/edges/khvylya-ramka.webp?v=4) 0 0/100% 100% no-repeat;mask:url(img/edges/khvylya-ramka.webp?v=4) 0 0/100% 100% no-repeat}
 
 /* Більший текст, щоб легше читалося з телефона (22.12): ярлички 12,8 → 14, «Чому саме» 15 → 16 */
 .fit .tag{font-size:4.33cqw}
@@ -1469,6 +1450,56 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 .prog .les-t small{font-weight:500}
 .hero .hero-h-rest{font-weight:700}
 .hero p.facts-line.facts-under{font-weight:500!important}
+/* «Чому саме»: коротші відступи; документи великим планом, щоб читались заголовки */
+.science.why{padding-top:32px;padding-bottom:52px}
+.why .why-tag{margin-bottom:12px}
+.why .why-photo{margin-bottom:20px}
+.why .why-list.why-ov{margin-top:20px}
+.why .why-ov .ov{margin-bottom:22px;min-height:0}
+.why .why-ov .ov1{height:178px}.why .why-ov .ov2{height:116px}.why .why-ov .ov3{height:128px}.why .why-ov .ov4{height:100px;margin-bottom:0}
+.why .why-ov .ov1 p{padding-top:34px}.why .why-ov .ov2 p{padding-top:32px;padding-left:110px}.why .why-ov .ov3 p{padding-top:16px}.why .why-ov .ov4 p{padding-top:20px;padding-left:42.6%}
+.why .why-ov .ov1 .ins-a{left:auto;right:4px;top:2px;width:174px;height:auto;aspect-ratio:900/826}
+.why .why-ov .ov1 .ins-b{left:auto;right:-10px;top:110px;width:122px;height:auto;aspect-ratio:636/337}
+.why .why-ov .ov2 .ins-shelf{left:8px;top:0;width:86px;filter:brightness(1.14) contrast(1.04) saturate(1.12) drop-shadow(.12cqw .28cqw .18cqw rgba(60,15,25,.5)) drop-shadow(.25cqw .9cqw 1cqw rgba(110,40,55,.22))}
+.why .why-ov .ov3 .ins-wins{left:auto;right:-10px;top:0;width:160px;height:128px}
+.why .why-ov .ov3 .win{width:148px}
+.why .why-ov .ov3 .w2{left:12px;top:0}.why .why-ov .ov3 .w1{left:0;top:32px}.why .why-ov .ov3 .w3{left:12px;top:64px}
+.why .why-ov .ov4 .ins-pair{left:-10px;top:0;width:146px;height:100px}
+.why .why-ov .ov4 .pr2{left:8px;top:4px;width:134px;transform:rotate(3deg)}
+.why .why-ov .ov4 .pr1{left:0;top:46px;width:138px;transform:rotate(-3deg);z-index:2}
+.why .why-note{margin-top:28px;margin-bottom:0}
+/* «Чому саме»: виділене біле, решта тексту м'якша рожева — щоб виділення було видно на бордовому */
+.why .why-lead,.why .why-ov .ov p,.why .why-note .why-mark{color:#E6C3CA!important}
+.why .why-ov .ov p .ov-star{color:inherit!important}
+.why .why-lead b,.why .why-ov .ov p b,.why .why-ov .ov p strong.acc,.why .why-note .why-mark b{color:#fff!important}
+/* «А ще…»: фото їде вбік усередині рамки, за ним заїжджає наступне; переписка м'яко зсувається в той самий бік. --d: 1 вперед, -1 назад */
+section.girls{padding-top:40px}
+.g-stage{--d:1;width:300px;margin:20px auto 0;touch-action:pan-y}
+.g-stage .g-ab{position:static;width:100%;height:34px;margin:0 0 6px;align-items:flex-end;box-sizing:border-box;padding-bottom:4px}
+.g-stack{position:relative;width:300px;height:300px}
+.g-win{position:absolute;left:0;top:0;width:100%;height:100%;z-index:51;overflow:hidden;box-shadow:.4px .9px .6px rgba(60,15,25,.5),.8px 2.9px 3.2px rgba(110,40,55,.22);-webkit-user-select:none;user-select:none}
+.g-win .g-duo{position:absolute;left:0;top:0;width:100%;height:100%;margin:0;visibility:hidden;box-shadow:none}
+.g-win .g-duo::before{content:"";position:absolute;left:0;top:0;right:0;bottom:0;z-index:1;background:url(img/tex-paper-cream-tile.webp) 0 0/900px auto;mix-blend-mode:multiply;pointer-events:none}
+.g-win .g-ph{position:static;display:block;width:100%;height:100%;box-shadow:none}
+.g-win .g-after{z-index:2}
+.g-win .on,.g-win .was{visibility:visible}
+.go .g-win .on{animation:g-in .95s cubic-bezier(.5,.05,.2,1) both}
+.go .g-win .was{animation:g-out .95s cubic-bezier(.5,.05,.2,1) both}
+@keyframes g-in{from{transform:translateX(calc(var(--d)*103%))}to{transform:none}}
+@keyframes g-out{from{transform:none}to{transform:translateX(calc(var(--d)*-103%))}}
+.g-nav{position:absolute;top:50%;z-index:56;width:40px;height:64px;margin:-32px 0 0;padding:0 8px;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.g-nav.next{right:-37px}.g-nav.prev{left:-37px}
+.g-nav svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;color:var(--wine);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.g-msgs{display:grid;margin-top:12px}
+.g-msg{grid-area:1/1;visibility:hidden;padding-left:8px}
+.g-msg.on{visibility:visible}
+.go .g-msg.on>*{animation:g-min .65s .3s cubic-bezier(.2,.6,.3,1) both}
+.go .g-msg.was>*{animation:g-mout .28s ease-in both}
+@keyframes g-min{from{opacity:0;transform:translateX(calc(var(--d)*26px))}to{opacity:1;transform:none}}
+@keyframes g-mout{from{visibility:visible;opacity:1;transform:none}to{visibility:hidden;opacity:0;transform:translateX(calc(var(--d)*-26px))}}
+.g-stage .g-circle{width:196px;height:196px;margin:-42px 0 -16px auto;z-index:55}
+@media (prefers-reduced-motion:reduce){.g-stage .g-duo,.g-stage .g-msg>*{animation-duration:.01s!important;animation-delay:0s!important}}
+.girls-cta{margin-top:20px}
 /* Темний режим телефона. Браузер Samsung сам перефарбовує сайти, які не заявили підтримку темного
    («only light» він ігнорує). Тому заявляємо «light dark», а кольори лишаємо свої, світлі. */
 @media (prefers-color-scheme:dark){html{background-color:#ECDFD8;color:var(--ink)}}
