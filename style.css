@@ -1474,3 +1474,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 @media (prefers-color-scheme:dark){html{background-color:#ECDFD8;color:var(--ink)}}
 /* Браузер Samsung: без фактур із multiply (у його темному режимі вони стають сірою пеленою поверх усього) */
 .samsung body::before,.samsung .tm-frame::before,.samsung .tm-iscr::before,.samsung .tm-iphone::after,.samsung .how .mini::before,.samsung .how .mini::after,.samsung .how .inci p::after{content:none;display:none}
+/* під текстом на Samsung чистий колір замість картинки: темний режим затемнює його разом із текстом */
+.samsung .journal,.samsung section.girls,.samsung .change,.samsung .faq{background-image:none}
+.samsung .inside .tm,.samsung .inside::after{background-image:none;background-color:#F6DCDF}
+.samsung .how .note-w .note.rose{--bg:#F2CBD1}
+.samsung .why .why-tag mark{border-image:none!important;border-color:transparent!important;background:#F2CBD1!important;mix-blend-mode:normal!important}
+.samsung .why .why-tag{mix-blend-mode:normal}
+.samsung .faq .faq-h::before,.samsung .fq-x::before,.samsung .fq-x::after{display:none!important}

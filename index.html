@@ -59,7 +59,7 @@ if (/SamsungBrowser/i.test(navigator.userAgent)) document.documentElement.classL
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=684">
+<link rel="stylesheet" href="style.css?v=687">
 </head>
 <body>
 <header class="hero">
@@ -254,7 +254,7 @@ if (/SamsungBrowser/i.test(navigator.userAgent)) document.documentElement.classL
     <details class="fq"><summary><span class="fq-q">що буде після оплати?</span><i class="fq-x" aria-hidden="true"></i></summary><p>тебе одразу перекине на&nbsp;закритий Telegram-канал інтенсиву, де є&nbsp;все: уроки, гайд і&nbsp;підбірка. тільки не&nbsp;закривай сторінку, поки не&nbsp;зайдеш у&nbsp;канал. а&nbsp;якщо щось пішло не&nbsp;так, напиши мені <a class="fq-link" href="https://t.me/ireenna" target="_blank" rel="noopener">@ireenna</a>, додам тебе сама 🤍</p></details>
       <details class="fq"><summary><span class="fq-q">для якого типу волосся цей інтенсив?</span><i class="fq-x" aria-hidden="true"></i></summary><p>для будь-якого. за&nbsp;гайдом ти визначиш своє волосся: товщину, стан і&nbsp;пористість, а&nbsp;далі підбереш догляд саме під&nbsp;нього</p></details>
     <details class="fq"><summary><span class="fq-q">доступ на скільки?</span><i class="fq-x" aria-hidden="true"></i></summary><p>безстроковий. повертаєшся до&nbsp;уроків і&nbsp;підбірки будь-коли</p></details>
-    <details class="fq"><summary><span class="fq-q">у мене фарбоване волосся, інтенсив точно підійде?</span><i class="fq-x" aria-hidden="true"></i></summary><p>так! правильно підібраний догляд — маст хев для&nbsp;фарбованого волосся, а&nbsp;для&nbsp;блонду особливо. в&nbsp;уроках і&nbsp;підбірках ти знайдеш поради, як за&nbsp;ним доглядати й&nbsp;підтримувати холодний відтінок</p></details>
+    <details class="fq"><summary><span class="fq-q">у мене фарбоване волосся, мені точно підійде?</span><i class="fq-x" aria-hidden="true"></i></summary><p>так! правильно підібраний догляд — маст хев для&nbsp;фарбованого волосся, а&nbsp;для&nbsp;блонду особливо. в&nbsp;уроках і&nbsp;підбірках ти знайдеш поради, як за&nbsp;ним доглядати й&nbsp;підтримувати холодний відтінок</p></details>
     <details class="fq"><summary><span class="fq-q">доведеться купувати дорогі засоби?</span><i class="fq-x" aria-hidden="true"></i></summary><p>ні. на&nbsp;інтенсиві ти отримаєш підбірки засобів у&nbsp;різних цінових категоріях — від мас-маркету до&nbsp;люксу</p></details>
     <details class="fq"><summary><span class="fq-q">я живу за кордоном, це для мене?</span><i class="fq-x" aria-hidden="true"></i></summary><p>так. багато засобів із&nbsp;підбірки продаються і&nbsp;в&nbsp;Україні, і&nbsp;в&nbsp;різних країнах ЄС, і&nbsp;онлайн. а&nbsp;ще ти навчишся знаходити в&nbsp;складі ключові компоненти, тож підбереш своє в&nbsp;будь-якому магазині</p></details>
     <details class="fq"><summary><span class="fq-q">я вже багато знаю про догляд, мені це треба?</span><i class="fq-x" aria-hidden="true"></i></summary><p>тут усе зібрано в&nbsp;одному місці, з&nbsp;конкретними засобами й&nbsp;порядком дій. навіть якщо щось уже знаєш, складеш із&nbsp;цього свою систему</p></details>
@@ -316,6 +316,7 @@ document.addEventListener('visibilitychange',function(){ if(!document.hidden) pl
 <script src="pay.js?v=1" defer></script>
 <script src="prog.js?v=5" defer></script>
 <script src="protect.js?v=1" defer></script>
+<script>if(document.documentElement.classList.contains('samsung')) addEventListener('DOMContentLoaded',function(){ var s=document.createElement('script'); s.src='samsung.js?v=1'; document.body.appendChild(s); });</script>
 <script>
 /* дуже старі телефони (iOS 15 і нижче): окремий файл, сучасні його не вантажать */
 if(!(window.CSS&&CSS.supports&&CSS.supports('width','1cqw'))) addEventListener('DOMContentLoaded',function(){ var s=document.createElement('script'); s.src='old-browsers.js?v=1'; document.body.appendChild(s); });
