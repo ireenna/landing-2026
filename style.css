@@ -1188,10 +1188,10 @@ section.girls{padding-bottom:36px}
 .prog-h2{display:block;margin:0 auto;font-size:24px;line-height:1.1;color:var(--wine)}
 .prog-list{margin-top:20px;display:flex;flex-direction:column;gap:9px}
 .les{background:#F2CBD1;color:var(--wine);border-radius:3px;overflow:hidden;box-shadow:.4px .9px .6px rgba(60,15,25,.5),.8px 2.9px 3.2px rgba(110,40,55,.22)}
-.les summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding-right:18px;min-height:72px;-webkit-tap-highlight-color:transparent}
+.les summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding-right:18px;min-height:68px;-webkit-tap-highlight-color:transparent}
 .les summary::-webkit-details-marker{display:none}
-.les-ph{flex:none;width:72px;height:72px;object-fit:cover;display:block}
-.les-t{flex:1;font:700 16px/1.2 var(--sf);letter-spacing:-.02em}
+.les-ph{flex:none;width:68px;height:68px;object-fit:cover;display:block}
+.les-t{flex:1;font:600 15px/1.2 var(--sf);letter-spacing:-.02em}
 .les-t small{display:block;margin-bottom:2px;font:500 12.5px/1.2 var(--sf);letter-spacing:0}
 .les .fq-x{position:relative;flex:none;width:20px;height:20px;margin:0;border:0;background:none;transition:transform .52s cubic-bezier(.4,0,.2,1)}
 .les .fq-x::before,.les .fq-x::after{content:"";position:absolute;left:0;right:0;top:50%;width:auto;height:1.2px;margin-top:-.6px;border-radius:0;background:var(--wine)}
@@ -1204,12 +1204,12 @@ section.girls{padding-bottom:36px}
 .les-in li+li{margin-top:7px}
 .les-in li::before{content:"✦";position:absolute;left:0;top:.15em;font-size:10px;color:var(--wine)}
 .les-w{background:#6B1A2C;color:#F7E3E6}
-.les-w summary{padding-left:18px}
+.les-w summary{padding-left:18px;min-height:62px}
 .les-w .fq-x::before,.les-w .fq-x::after{background:#F7E3E6}
 .les-w .les-in ul{padding-top:0}
 .les-w .les-in li,.les-w .les-in li::before{color:#F7E3E6}
 section.girls{padding-bottom:48px}
-.prog{padding:48px 16px 56px;background:#5A1424 url(img/wine-soft-bg.jpg?v=1) center top/100% auto repeat-y}
+.prog{padding:48px 16px 50px;background:#5A1424 url(img/wine-soft-bg.jpg?v=1) center top/100% auto repeat-y}
 .prog-h2{color:#F7E3E6}
 .les-w{background:#FBF6EF;color:var(--wine)}
 .les-w .fq-x::before,.les-w .fq-x::after{background:var(--wine)}
@@ -1221,7 +1221,7 @@ section.girls{padding-bottom:48px}
 .les .fq-x::before,.les .fq-x::after,.les-w .fq-x::before,.les-w .fq-x::after{background:#F7E3E6}
 .les .les-in li,.les-w .les-in li{color:#F7E3E6}
 .les .les-in li::before,.les-w .les-in li::before{color:#E3A9B4}
-.les-t small{color:#E3A9B4}
+.les-t small{color:#E6C3CA}
 .les,.les-w{background:var(--wine-dk)}
 .prog-h2{margin-top:-8px}
 .les-t{text-wrap:balance}
@@ -1229,7 +1229,7 @@ section.girls{padding-bottom:48px}
 .les-lead{margin:0;padding:14px 18px 0;font:600 15px/1.35 var(--sf);letter-spacing:-.01em;color:#F7E3E6;text-wrap:pretty}
 .les-w .les-lead{padding-top:2px}
 .les-in ul,.les-w .les-in ul{padding-top:10px}
-.les .les-in li,.les-w .les-in li{color:#E6BFC7;font-size:14px}
+.les .les-in li,.les-w .les-in li{color:#E6C3CA;font-size:14px}
 .les .les-in li::before{top:0;height:19.6px;line-height:19.6px;font-size:10px}
 .les-plus{position:relative;margin:0 18px;padding:11px 0 15px 18px;border-top:1px solid rgba(227,169,180,.28);font:600 14px/1.4 var(--sf);letter-spacing:-.01em;color:#F7E3E6;text-wrap:pretty}
 .les-plus b{position:absolute;left:-1px;top:11px;font-weight:600;color:#E3A9B4}
@@ -1297,7 +1297,7 @@ section.girls{padding-bottom:48px}
 .inside::after{height:103px;background:url(img/inside-nyz-rivnyi.webp?v=1) center top/100% 100% no-repeat;filter:drop-shadow(0 .8px .6px rgba(60,15,25,.28)) drop-shadow(0 4px 6px rgba(74,15,29,.2))}
 .journal::after{display:none}
 .inside .tm{background-image:url(img/inside-paper-rivnyi.webp?v=1)}
-.prog-cta{margin-top:32px;text-align:center}
+.prog-cta{margin-top:28px;text-align:center}
 .prog-cta .btn{background:#F7E3E6;color:var(--wine)}
 a.btn{box-sizing:border-box;width:312px;max-width:100%;padding-left:12px;padding-right:12px;text-align:center}
 a.btn{position:relative}
@@ -1362,7 +1362,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 .why .why-lead{letter-spacing:-.015em}
 .why .ov4 p{padding-left:42%;letter-spacing:-.01em}
 .why .why-note .why-mark{font-size:16px!important;letter-spacing:-.012em}
-.prog-list{margin-top:32px}
+.prog-list{margin-top:28px;gap:8px}
 
 /* Чек: зубчики однією фігурою — з багатьох смужок маски на iPhone були видні вертикальні риски */
 .receipt{-webkit-mask:none;mask:none;clip-path:polygon(0 8.5px,calc(50% - 170px) 10px,calc(50% - 160px) 0,calc(50% - 150px) 10px,calc(50% - 140px) 0,calc(50% - 130px) 10px,calc(50% - 120px) 0,calc(50% - 110px) 10px,calc(50% - 100px) 0,calc(50% - 90px) 10px,calc(50% - 80px) 0,calc(50% - 70px) 10px,calc(50% - 60px) 0,calc(50% - 50px) 10px,calc(50% - 40px) 0,calc(50% - 30px) 10px,calc(50% - 20px) 0,calc(50% - 10px) 10px,calc(50% + 0px) 0,calc(50% + 10px) 10px,calc(50% + 20px) 0,calc(50% + 30px) 10px,calc(50% + 40px) 0,calc(50% + 50px) 10px,calc(50% + 60px) 0,calc(50% + 70px) 10px,calc(50% + 80px) 0,calc(50% + 90px) 10px,calc(50% + 100px) 0,calc(50% + 110px) 10px,calc(50% + 120px) 0,calc(50% + 130px) 10px,calc(50% + 140px) 0,calc(50% + 150px) 10px,calc(50% + 160px) 0,calc(50% + 170px) 10px,100% 8.5px,100% calc(100% - 8.5px),calc(50% + 170px) calc(100% - 10px),calc(50% + 160px) 100%,calc(50% + 150px) calc(100% - 10px),calc(50% + 140px) 100%,calc(50% + 130px) calc(100% - 10px),calc(50% + 120px) 100%,calc(50% + 110px) calc(100% - 10px),calc(50% + 100px) 100%,calc(50% + 90px) calc(100% - 10px),calc(50% + 80px) 100%,calc(50% + 70px) calc(100% - 10px),calc(50% + 60px) 100%,calc(50% + 50px) calc(100% - 10px),calc(50% + 40px) 100%,calc(50% + 30px) calc(100% - 10px),calc(50% + 20px) 100%,calc(50% + 10px) calc(100% - 10px),calc(50% + 0px) 100%,calc(50% - 10px) calc(100% - 10px),calc(50% - 20px) 100%,calc(50% - 30px) calc(100% - 10px),calc(50% - 40px) 100%,calc(50% - 50px) calc(100% - 10px),calc(50% - 60px) 100%,calc(50% - 70px) calc(100% - 10px),calc(50% - 80px) 100%,calc(50% - 90px) calc(100% - 10px),calc(50% - 100px) 100%,calc(50% - 110px) calc(100% - 10px),calc(50% - 120px) 100%,calc(50% - 130px) calc(100% - 10px),calc(50% - 140px) 100%,calc(50% - 150px) calc(100% - 10px),calc(50% - 160px) 100%,calc(50% - 170px) calc(100% - 10px),0 calc(100% - 8.5px))}
@@ -1446,7 +1446,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 .how-s svg.pb{stroke-width:1.35px}
 .how .note-w .note p,.how .nt-n,.girls .g-say,.change .receipt li,.change .receipt li span,.change .r-sub,.hero .hc-t{font-weight:450}
 #why p,.foot3 .f3-card a,.foot3 .f3-req p{font-weight:500}
-.prog .les-t,.change .receipt li b{font-weight:700}
+.change .receipt li b{font-weight:700}
 .prog .les-t small{font-weight:500}
 .hero .hero-h-rest{font-weight:700}
 .hero p.facts-line.facts-under{font-weight:500!important}
@@ -1473,11 +1473,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light dark
 .why .why-ov .ov p .ov-star{color:inherit!important}
 .why .why-lead b,.why .why-ov .ov p b,.why .why-ov .ov p strong.acc,.why .why-note .why-mark b{color:#fff!important}
 /* «А ще…»: фото їде вбік усередині рамки, за ним заїжджає наступне; переписка м'яко зсувається в той самий бік. --d: 1 вперед, -1 назад */
-section.girls{padding-top:40px}
-.g-stage{--d:1;width:300px;margin:20px auto 0;touch-action:pan-y}
-.g-stage .g-ab{position:static;width:100%;height:34px;margin:0 0 6px;align-items:flex-end;box-sizing:border-box;padding-bottom:4px}
+section.girls{padding:34px 16px 40px}
+.g-stage{--d:1;width:300px;margin:12px auto 0;touch-action:pan-y}
+.g-stage .g-ab{position:static;width:100%;height:27px;margin:0 0 4px;align-items:flex-end;box-sizing:border-box;padding-bottom:4px}
+/* однаковий розмір літер: картинки зроблені одним кеглем, 148 і 98 px заввишки */
+.g-stage .g-ab img{height:22.2px}
+.g-stage .g-ab img:last-child{height:14.7px}
 .g-stack{position:relative;width:300px;height:300px}
-.g-win{position:absolute;left:0;top:0;width:100%;height:100%;z-index:51;overflow:hidden;box-shadow:.4px .9px .6px rgba(60,15,25,.5),.8px 2.9px 3.2px rgba(110,40,55,.22);-webkit-user-select:none;user-select:none}
+.g-win{position:absolute;left:0;top:0;width:100%;height:100%;z-index:51;overflow:hidden;box-shadow:0 1px 1.5px rgba(74,48,36,.28),1px 5px 10px rgba(74,48,36,.2);-webkit-user-select:none;user-select:none}
 .g-win .g-duo{position:absolute;left:0;top:0;width:100%;height:100%;margin:0;visibility:hidden;box-shadow:none}
 .g-win .g-duo::before{content:"";position:absolute;left:0;top:0;right:0;bottom:0;z-index:1;background:url(img/tex-paper-cream-tile.webp) 0 0/900px auto;mix-blend-mode:multiply;pointer-events:none}
 .g-win .g-ph{position:static;display:block;width:100%;height:100%;box-shadow:none}
@@ -1490,16 +1493,22 @@ section.girls{padding-top:40px}
 .g-nav{position:absolute;top:50%;z-index:56;width:40px;height:64px;margin:-32px 0 0;padding:0 8px;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .g-nav.next{right:-37px}.g-nav.prev{left:-37px}
 .g-nav svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;color:var(--wine);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.g-msgs{display:grid;margin-top:12px}
+.g-msgs{display:grid;margin-top:10px}
+.g-stage .g-say{padding:7px 13px 8px;font-size:14px;line-height:1.3;filter:drop-shadow(0 .8px .8px rgba(74,48,36,.2)) drop-shadow(1px 3px 5px rgba(74,48,36,.15))}
+.g-stage .g-say small,.g-stage .g-re{font-size:14px;line-height:1.3}
+.g-stage .g-re{margin:2px 0 4px;padding:2px 9px 3px}
 .g-msg{grid-area:1/1;visibility:hidden;padding-left:8px}
 .g-msg.on{visibility:visible}
 .go .g-msg.on>*{animation:g-min .65s .3s cubic-bezier(.2,.6,.3,1) both}
 .go .g-msg.was>*{animation:g-mout .28s ease-in both}
 @keyframes g-min{from{opacity:0;transform:translateX(calc(var(--d)*26px))}to{opacity:1;transform:none}}
 @keyframes g-mout{from{visibility:visible;opacity:1;transform:none}to{visibility:hidden;opacity:0;transform:translateX(calc(var(--d)*-26px))}}
-.g-stage .g-circle{width:196px;height:196px;margin:-42px 0 -16px auto;z-index:55}
+.g-stage .g-circle{width:170px;height:170px;margin:-44px 4px -18px auto;z-index:55;box-shadow:0 1px 1.5px rgba(74,48,36,.28),1px 5px 10px rgba(74,48,36,.2)}
 @media (prefers-reduced-motion:reduce){.g-stage .g-duo,.g-stage .g-msg>*{animation-duration:.01s!important;animation-delay:0s!important}}
-.girls-cta{margin-top:20px}
+/* напис лежить поверх заголовка, обводка кольору паперу відділяє його від літер (як у «Чому саме»); left ставить петельку «щ» у проміжок між словами */
+.girls-h .girls-sloop{width:144px;position:relative;z-index:1;left:-13px;margin-bottom:-14px;filter:drop-shadow(1.2px 0 0 #F7F0E8) drop-shadow(-1.2px 0 0 #F7F0E8) drop-shadow(0 1.2px 0 #F7F0E8) drop-shadow(0 -1.2px 0 #F7F0E8)}
+.girls-h .girls-h2{line-height:1.02}
+.girls-cta{margin-top:18px}
 /* Темний режим телефона. Браузер Samsung сам перефарбовує сайти, які не заявили підтримку темного
    («only light» він ігнорує). Тому заявляємо «light dark», а кольори лишаємо свої, світлі. */
 @media (prefers-color-scheme:dark){html{background-color:#ECDFD8;color:var(--ink)}}
